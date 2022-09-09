@@ -11,7 +11,7 @@
 ## Spec
 Each user will be provided with an Ubuntu Server. Each server's specs are as it follows
 > The spec below is subjected to changes. Without any prior announcement.
-- 2 CPU cores
+- 4 CPU cores
 - 2GB RAM
 - 10GB HDD storage
 
@@ -64,5 +64,3 @@ And then
 ```
 sudo apt-get install PACKAGE_YOU_WANT
 ```
-
-
