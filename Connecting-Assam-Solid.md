@@ -10,10 +10,13 @@
 
 ## Spec
 Each user will be provided with an Ubuntu Server. Each server's specs are as it follows
-> The spec below is subjected to changes. Without any prior announcement.
-- 4 CPU cores
-- 2GB RAM
-- 10GB HDD storage
+> The spec below is subjected to changes without any prior notice.
+
+|Plan Name|Storage Size|CPU Core Count|RAM Size|
+|--|--|--|--|
+|Lite|10GB|1|4GB|
+|Many|10GB|8|10GB|
+|Big|100GB|8|20GB|
 
 ## Connecting
 TLDR: Connecting Assam-Solid server is just like connecting to old `assam.dankook.ac.kr` server.
