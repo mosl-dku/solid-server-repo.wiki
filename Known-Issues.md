@@ -1,4 +1,7 @@
-## Issue
+# Known Issues
+A document that contains all known issues with Assam-Solid Cloud.
+
+## 1. Issue: Github Clone fail issue
 When `git clone`ing some repository from Github, there might be a bug with cloning.
 
 ```
